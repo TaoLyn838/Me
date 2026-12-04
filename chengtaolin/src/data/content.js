@@ -58,12 +58,7 @@ export const site = {
         {
           heading: 'Education',
           paragraphs: [
-            [
-              { text: 'MS in Computer Science', strong: true },
-              ' (Focus: Data Science), University of Massachusetts Amherst (2025–2026)',
-              { br: true },
-              'Coursework: Statistics, Information Retrieval, Reinforcement Learning, Generative AI.',
-            ],
+            [{ text: 'MS in Computer Science', strong: true }, ' (Data Science), University of Massachusetts Amherst (2025–2026)'],
             [{ text: 'BS in Computer Science', strong: true }, ', University of Massachusetts Boston (2019–2024)'],
           ],
         },
@@ -92,9 +87,7 @@ export const site = {
             [
               'At ',
               { text: 'CodePath', strong: true },
-              ' (2024–2025), I served as a Tech Fellow for Technical Interview Prep, a Python data structures and algorithms course with live classes of 150+ students. Each week, I led 5–6 breakout groups through live problem-solving and debugging, and was nominated ',
-              { text: '“Best Tech Fellow”', em: true },
-              '.',
+              ' (2024–2025), I served as a Tech Fellow for Technical Interview Prep, a Python data structures and algorithms course with live classes of 150+ students. Each week, I led 5–6 breakout groups through live problem-solving and debugging.',
             ],
             [
               'Outside of formal research and coursework, I enjoy shipping products quickly at hackathons—including ',
@@ -170,12 +163,7 @@ export const site = {
         {
           heading: '教育背景',
           paragraphs: [
-            [
-              { text: '计算机科学硕士', strong: true },
-              '（方向：数据科学），UMass Amherst（2025–2026）',
-              { br: true },
-              '课程：统计学、信息检索、强化学习、生成式 AI。',
-            ],
+            [{ text: '计算机科学硕士', strong: true }, '（数据科学），UMass Amherst（2025–2026）'],
             [{ text: '计算机科学学士', strong: true }, '，UMass Boston（2019–2024）'],
           ],
         },
@@ -204,9 +192,7 @@ export const site = {
             [
               '2024 至 2025 年，我在 ',
               { text: 'CodePath', strong: true },
-              ' 的技术面试准备课（Python 数据结构与算法）担任技术助教，线上课每次有 150+ 名学生。每周我带 5–6 个小组现场解题和调试，曾获',
-              { text: '「最佳技术助教」', em: true },
-              '提名。',
+              ' 的技术面试准备课（Python 数据结构与算法）担任技术助教，线上课每次有 150+ 名学生。每周我带 5–6 个小组现场解题和调试。',
             ],
             [
               '在正式的研究和课程之外，我喜欢在黑客松上快速做出产品，比如 ',
