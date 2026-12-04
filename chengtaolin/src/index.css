@@ -276,9 +276,6 @@ p {
 .about-section p + p {
   margin-top: 16px;
 }
-.about-section.compact p + p {
-  margin-top: 4px;
-}
 
 /* ---- Footer ---- */
 .site-footer {

@@ -11,7 +11,7 @@ export function AboutPage() {
     <main className="role-main about-main">
       <h1 className="page-title">{about.title}</h1>
       {about.sections.map((section, i) => (
-        <section key={section.heading} className={section.compact ? 'about-section compact' : 'about-section'}>
+        <section key={section.heading} className="about-section">
           {i > 0 && <hr className="rule" />}
           <h2 className="eyebrow">{section.heading}</h2>
           {section.paragraphs.map((parts, j) => (

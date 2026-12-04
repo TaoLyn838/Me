@@ -25,14 +25,16 @@ export const site = {
     footer: '© 2026 Chengtao Lin',
     home: {
       intro: [
-        ['Hi, I’m ', { text: 'Chengtao', strong: true }, ' — a software engineer and AI/ML researcher based in Boston.'],
+        ['Hi, I’m ', { text: 'Chengtao', strong: true }, ', a software engineer and AI/ML researcher based in Boston.'],
         [
-          'I recently completed my ',
-          { text: 'MS in Computer Science at UMass Amherst', strong: true },
-          ' (2026). My work sits at the intersection of systems and AI: I build backend and full-stack applications, evaluate and benchmark LLMs, and co-authored a paper accepted to ',
-          { text: 'Findings of EACL 2027', strong: true },
-          '. Previously, I was a Research Fellow at the UMass Boston AI Lab and a ',
+          'I built my software engineering foundation during my CS undergrad at ',
+          { text: 'UMass Boston', strong: true },
+          '—developing backend, full-stack, and iOS apps—while spending over two years on NLP research in the UMass Boston AI Lab and mentoring 150+ students as a ',
           { text: 'CodePath Tech Fellow', strong: true },
+          '. I recently completed my ',
+          { text: 'MS in Computer Science at UMass Amherst', strong: true },
+          ' focusing on Data Science, where I designed the LLM-as-a-Judge evaluation pipeline for a paper accepted to ',
+          { text: 'Findings of EACL 2027', strong: true },
           '.',
         ],
         [
@@ -56,25 +58,31 @@ export const site = {
         {
           heading: 'Education',
           paragraphs: [
-            [{ text: 'MS in Computer Science', strong: true }, ', University of Massachusetts Amherst (2025–2026)'],
+            [
+              { text: 'MS in Computer Science', strong: true },
+              ' (Focus: Data Science), University of Massachusetts Amherst (2025–2026)',
+              { br: true },
+              'Coursework: Statistics, Information Retrieval, Reinforcement Learning, Generative AI.',
+            ],
             [{ text: 'BS in Computer Science', strong: true }, ', University of Massachusetts Boston (2019–2024)'],
           ],
-          compact: true,
         },
         {
           heading: 'Research',
           paragraphs: [
             [
-              'From 2024 to 2026, I was a Research Fellow at the ',
-              { text: 'UMass Boston Artificial Intelligence Lab', strong: true },
-              '. I built PyTorch data-preprocessing pipelines for PubMed, WikiText, and BabyLM corpora, prototyped GNN and CNN models, and ran a pre-registered study investigating whether sentence structure helps a frozen hallucination detector.',
-            ],
-            [
-              'At UMass Amherst, I designed the LLM-as-a-Judge evaluation pipeline and prompts for ',
+              'At ',
+              { text: 'UMass Amherst', strong: true },
+              ', I collaborated with PhD students on research experiments and designed the LLM-as-a-Judge evaluation pipeline and prompts for ',
               { text: 'Rethinking Patient Education as Multi-turn Multi-modal Interaction', href: 'https://arxiv.org/abs/2604.14656', em: true },
               ', which benchmarked 13 vision-language models and was accepted to ',
               { text: 'Findings of EACL 2027', strong: true },
               '.',
+            ],
+            [
+              'Previously, I spent over two years (2024–2026) as a Research Fellow at the ',
+              { text: 'UMass Boston Artificial Intelligence Lab', strong: true },
+              ' working with my advisor on NLP research. I handled data preprocessing (PyTorch pipelines for PubMed, WikiText, and BabyLM), turned research ideas into working experimental code (prototyping GNN/CNN models and running a pre-registered study on sentence structure for hallucination detection), and regularly analyzed results with my advisor to iterate on our approach.',
             ],
           ],
         },
@@ -131,13 +139,15 @@ export const site = {
       intro: [
         ['你好，我是', { text: '林程涛', strong: true }, '，一名常驻波士顿的软件工程师和 AI/ML 研究者。'],
         [
-          '我于 2026 年在 ',
-          { text: 'UMass Amherst 获得计算机科学硕士学位', strong: true },
-          '。我的工作处在系统与 AI 的交叉点：开发后端与全栈应用，评测大模型并做基准测试，还参与合著了一篇被 ',
-          { text: 'EACL 2027 Findings', strong: true },
-          ' 接收的论文。此前，我在 UMass Boston 人工智能实验室担任研究员，也是 ',
+          '我在 ',
+          { text: 'UMass Boston', strong: true },
+          ' 读计算机本科期间打下了软件工程基础，开发过后端、全栈和 iOS 应用；同时在 UMass Boston 人工智能实验室做了两年多的 NLP 研究，并作为 ',
           { text: 'CodePath 技术助教', strong: true },
-          '。',
+          '辅导过 150+ 名学生。我最近在 ',
+          { text: 'UMass Amherst 完成了计算机科学硕士学位', strong: true },
+          '（方向为数据科学），期间为一篇被 ',
+          { text: 'EACL 2027 Findings', strong: true },
+          ' 接收的论文设计了 LLM-as-a-Judge 评测管线。',
         ],
         [
           '我正在寻找',
@@ -160,25 +170,31 @@ export const site = {
         {
           heading: '教育背景',
           paragraphs: [
-            [{ text: '计算机科学硕士', strong: true }, '，UMass Amherst（2025–2026）'],
+            [
+              { text: '计算机科学硕士', strong: true },
+              '（方向：数据科学），UMass Amherst（2025–2026）',
+              { br: true },
+              '课程：统计学、信息检索、强化学习、生成式 AI。',
+            ],
             [{ text: '计算机科学学士', strong: true }, '，UMass Boston（2019–2024）'],
           ],
-          compact: true,
         },
         {
           heading: '研究经历',
           paragraphs: [
             [
-              '2024 至 2026 年，我在 ',
-              { text: 'UMass Boston 人工智能实验室', strong: true },
-              '担任研究员：为 PubMed、WikiText 和 BabyLM 语料搭建 PyTorch 数据预处理管线，实现 GNN 与 CNN 模型原型，并完成了一项预注册研究，检验句法结构能否帮助一个冻结的幻觉检测模型。',
-            ],
-            [
-              '在 UMass Amherst，我为论文',
+              '在 ',
+              { text: 'UMass Amherst', strong: true },
+              '，我与博士生合作开展研究实验，并为论文',
               { text: '《Rethinking Patient Education as Multi-turn Multi-modal Interaction》', href: 'https://arxiv.org/abs/2604.14656', em: true },
               '设计了 LLM-as-a-Judge 评测管线和评测提示词，对 13 个视觉语言模型做了基准评测；该论文已被 ',
               { text: 'EACL 2027 Findings', strong: true },
               ' 接收。',
+            ],
+            [
+              '此前，我在 ',
+              { text: 'UMass Boston 人工智能实验室', strong: true },
+              '担任研究员两年多（2024–2026），与导师一起做 NLP 研究：负责数据预处理（为 PubMed、WikiText 和 BabyLM 搭建 PyTorch 管线），把研究想法落地成可运行的实验代码（实现 GNN/CNN 模型原型，并完成一项关于句法结构与幻觉检测的预注册研究），并定期与导师一起分析结果、迭代研究方法。',
             ],
           ],
         },
