@@ -30,7 +30,7 @@ export const site = {
         [
           'I’m a software engineer and researcher who builds AI tooling, backend systems and apps. I finished my MS in Computer Science at UMass Amherst in 2026. Most recently I ',
           { text: 'benchmarked how fast LLMs respond under load', page: 'ai-ml' },
-          ' and ran a pre-registered study of training data for AI characters that stay in character.',
+          ' and ran a pre-registered study of training data for AI characters that stay in character. Right now I’m building a data-cleaning pipeline for Chinese NPC dialogue fine-tuning.',
         ],
         [
           'I’m looking for full-time roles in ',
@@ -46,16 +46,16 @@ export const site = {
           paragraphs: [
             ['MS, Computer Science, UMass Amherst (2025–2026). BS, Computer Science, UMass Boston (2019–2024).'],
             [
-              'From 2024 to 2026 I was a Research Fellow in the UMass Boston Artificial Intelligence Lab, where I built reusable Python experiment pipelines and ran a pre-registered study of whether sentence structure helps a frozen hallucination detector. I also built the LM-judge evaluation pipeline for ',
+              'From 2024 to 2026 I was a Research Fellow in the UMass Boston Artificial Intelligence Lab, where I built PyTorch data-preprocessing pipelines for PubMed, WikiText and BabyLM corpora, prototyped GNN and CNN models, and ran a pre-registered study of whether sentence structure helps a frozen hallucination detector. At UMass Amherst I built the LLM-as-a-Judge evaluation pipeline, and wrote its prompts, for ',
               { text: 'Rethinking Patient Education as Multi-turn Multi-modal Interaction', href: 'https://arxiv.org/abs/2604.14656' },
-              ', accepted to Findings of EACL 2027.',
+              ', which compared 13 vision-language models and was accepted to Findings of EACL 2027.',
             ],
           ],
         },
         {
           heading: 'Professional',
           paragraphs: [
-            ['At CodePath (2024–2025) I was a Tech Fellow for live classes of 150+ students, leading 5–6 breakout groups through labs and reviewing code. I was nominated “Best Tech Fellow”.'],
+            ['At CodePath (2024–2025) I was a Tech Fellow for Technical Interview Prep, a Python data structures and algorithms course with live classes of 150+ students. Each week I led 5–6 breakout groups of 4–5 students through live problem-solving and debugging, and was nominated “Best Tech Fellow”.'],
             [
               'Outside of work I build at hackathons: ',
               { text: 'Ree-See.it', href: 'https://devpost.com/software/ree-see-it' },
@@ -93,7 +93,7 @@ export const site = {
         [
           '我是一名软件工程师和研究者，主要做 AI 工具、后端系统和应用开发。2026 年在 UMass Amherst 获得计算机科学硕士学位。最近我',
           { text: '测量了大模型在高负载下的响应速度', page: 'ai-ml' },
-          '，并完成了一项预注册研究，探讨怎样的训练数据能让 AI 角色「不出戏」。',
+          '，并完成了一项预注册研究，探讨怎样的训练数据能让 AI 角色「不出戏」。目前我在搭建一条中文 NPC 对话微调数据的清洗管线。',
         ],
         [
           '我正在寻找',
@@ -109,16 +109,16 @@ export const site = {
           paragraphs: [
             ['计算机科学硕士，UMass Amherst（2025–2026）；计算机科学学士，UMass Boston（2019–2024）。'],
             [
-              '2024 至 2026 年，我在 UMass Boston 人工智能实验室担任研究员，搭建可复用的 Python 实验管线，并完成了一项预注册研究：检验句法结构能否帮助一个冻结的幻觉检测模型。我还为论文',
+              '2024 至 2026 年，我在 UMass Boston 人工智能实验室担任研究员，为 PubMed、WikiText 和 BabyLM 语料搭建 PyTorch 数据预处理管线，实现 GNN 与 CNN 原型，并完成了一项预注册研究：检验句法结构能否帮助一个冻结的幻觉检测模型。在 UMass Amherst，我为论文',
               { text: '《Rethinking Patient Education as Multi-turn Multi-modal Interaction》', href: 'https://arxiv.org/abs/2604.14656' },
-              '搭建了 LM-judge 评测管线，该论文已被 EACL 2027 Findings 接收。',
+              '搭建了 LLM-as-a-Judge 评测管线并撰写评测提示词，比较了 13 个视觉语言模型；该论文已被 EACL 2027 Findings 接收。',
             ],
           ],
         },
         {
           heading: '职业',
           paragraphs: [
-            ['2024 至 2025 年，我在 CodePath 担任技术助教，在 150+ 人的线上课中实时答疑，实验环节带 5–6 个小组，并做代码审查。曾获「最佳技术助教」提名。'],
+            ['2024 至 2025 年，我在 CodePath 的技术面试准备课（Python 数据结构与算法）担任技术助教，在 150+ 人的线上课中实时答疑；每周带 5–6 个小组（每组 4–5 人）现场解题和调试。曾获「最佳技术助教」提名。'],
             [
               '工作之外我常参加黑客松：',
               { text: 'Ree-See.it', href: 'https://devpost.com/software/ree-see-it' },
@@ -148,17 +148,25 @@ export const rolePages = {
       zh: '后端、全栈与 iOS 开发：把复杂状态整理成清晰的 API，数据密集的 React 前端，以及完整的移动应用。',
     },
     stack: [
-      { label: { en: 'Backend', zh: '后端' }, items: 'Python, FastAPI, Express, PostgreSQL, REST APIs, Docker' },
+      { label: { en: 'Backend', zh: '后端' }, items: 'Python, FastAPI, Pydantic, Express, PostgreSQL, REST APIs, Docker' },
       { label: { en: 'Frontend', zh: '前端' }, items: 'React, Vite, Tailwind, Material UI, Chart.js, Supabase' },
-      { label: { en: 'Mobile', zh: '移动端' }, items: 'Swift, SwiftUI, UIKit, MapKit, CoreLocation' },
+      { label: { en: 'Mobile', zh: '移动端' }, items: 'Swift, SwiftUI, UIKit, Vision, PDFKit, MapKit' },
     ],
     items: [
       {
         title: 'Block by Block',
         meta: { en: '2025 · Backend owner', zh: '2025 · 后端负责人' },
         desc: {
-          en: 'Owned the server-side API layer for a Minecraft plugin tool, turning player runtime state into responses and queries the frontend and analytics could use directly.',
-          zh: '负责 Minecraft 插件工具的服务端 API 层，把玩家运行时状态整理成前端与分析流程可直接使用的接口与查询。',
+          en: 'Owned the FastAPI backend for a graduate team’s Minecraft server-analytics tool: REST endpoints over PostgreSQL, with Pydantic request and response models agreed with the database and frontend teammates.',
+          zh: '研究生团队项目，Minecraft 服务器数据分析工具。我负责 FastAPI 后端：基于 PostgreSQL 的 REST 接口，用 Pydantic 定义请求与响应模型，并与数据库、前端同学对齐接口约定。',
+        },
+      },
+      {
+        title: 'PureScan',
+        meta: { en: '2025 · iOS', zh: '2025 · iOS' },
+        desc: {
+          en: 'On-device document scanner: multi-page capture, image enhancement and PDF export, with Vision edge detection mapped onto the SwiftUI preview.',
+          zh: '纯本地的文档扫描应用：多页拍摄、图像增强与 PDF 导出，并把 Vision 检测到的文档边缘映射到 SwiftUI 预览上。',
         },
       },
       {
@@ -200,8 +208,8 @@ export const rolePages = {
       title: { en: 'Tech Fellow, CodePath', zh: '技术助教，CodePath' },
       date: '2024–2025',
       body: {
-        en: 'Supported live classes of 150+ students and reviewed their code toward independent debugging. Nominated “Best Tech Fellow”.',
-        zh: '在 150+ 人的线上课中实时答疑，并通过代码审查引导学生独立排查问题。曾获「最佳技术助教」提名。',
+        en: 'Technical Interview Prep (Python data structures and algorithms): supported live classes of 150+ students and led 5–6 breakout groups a week, reading each student’s code before giving targeted hints. Nominated “Best Tech Fellow”.',
+        zh: '技术面试准备课（Python 数据结构与算法）：在 150+ 人的线上课中实时答疑，每周带 5–6 个小组，先读懂学生的代码再给出针对性提示。曾获「最佳技术助教」提名。',
       },
     },
   },
@@ -212,14 +220,22 @@ export const rolePages = {
       zh: '大模型推理服务、评测与训练数据实验。我习惯先定好什么结果才算数，再搭建测量它的管线。',
     },
     stack: [
-      { label: { en: 'Serving & data', zh: '推理与数据' }, items: 'vLLM, Ray Data, A100 GPUs, Python' },
-      { label: { en: 'Models', zh: '模型' }, items: 'Llama 3.1, Qwen3, MedGemma, OpenAI API' },
+      { label: { en: 'Serving & data', zh: '推理与数据' }, items: 'vLLM, SGLang, Ray, MinHash, fastText, Python' },
+      { label: { en: 'Models', zh: '模型' }, items: 'PyTorch, LoRA, Llama 3.1, Qwen, InternVL, MedGemma, OpenAI Batch API' },
       {
         label: { en: 'Evaluation', zh: '评测' },
         items: { en: 'LM judges, human grading, pre-registered experiments, retrieval', zh: 'LM 评审、人工评分、预注册实验、检索' },
       },
     ],
     items: [
+      {
+        title: 'NPC Dialogue Data Pipeline',
+        meta: { en: 'In progress', zh: '进行中' },
+        desc: {
+          en: 'A parallel Ray pipeline that cleans large Chinese dialogue datasets for NPC fine-tuning: heuristic filters, MinHash near-dedup and benchmark decontamination, a fastText classifier that drops out-of-character replies, and SGLang batch rewriting of chit-chat into persona-consistent data.',
+          zh: '基于 Ray 的并行管线，清洗大规模中文对话数据用于 NPC 微调：启发式过滤、MinHash 近重复去重与评测集去污染；用 fastText 分类器剔除出戏回复，再用 SGLang 批量推理把闲聊改写成符合人设的训练数据。',
+        },
+      },
       {
         title: 'LLM Inference Benchmark',
         meta: { en: '2026', zh: '2026' },
@@ -253,8 +269,8 @@ export const rolePages = {
           zh: '把放射影像的患者教育重新定义为医生 Agent 与模拟患者之间的多轮、多模态对话，并可按需生成示意图。',
         },
         impact: {
-          en: 'Accepted to Findings of EACL 2027. I built the LM-judge evaluation pipeline that compared outputs across several models.',
-          zh: '论文已被 EACL 2027 Findings 接收。我搭建了 LM-judge 评测管线，用统一流程比较多个模型的输出。',
+          en: 'Accepted to Findings of EACL 2027. I built the three-stage LLM-as-a-Judge pipeline (data audit, input extraction, resumable OpenAI Batch API runs with cost tracking), wrote the judge prompts, and scored 13 vision-language models across personalization, consultation and imaging tracks.',
+          zh: '论文已被 EACL 2027 Findings 接收。我搭建了三阶段 LLM-as-a-Judge 管线（数据审计、输入抽取、可续跑的 OpenAI Batch API 调用与成本统计），撰写评测提示词，并在个性化、问诊和影像三个方向上为 13 个视觉语言模型打分。',
         },
       },
       {
@@ -272,8 +288,8 @@ export const rolePages = {
       title: { en: 'Research Fellow, UMass Boston AI Lab', zh: '研究员，UMass Boston 人工智能实验室' },
       date: '2024–2026',
       body: {
-        en: 'Worked with my advisor on research direction and experiment design; owned literature review, data preprocessing and reusable Python experiment pipelines. Final project: a pre-registered study of whether sentence structure helps a frozen hallucination detector.',
-        zh: '与导师共同探讨研究方向与实验设计，负责文献调研、数据预处理以及可复用的 Python 实验管线。收尾项目：一项预注册研究，检验句法结构能否帮助一个冻结的幻觉检测模型。',
+        en: 'Built PyTorch NLP preprocessing pipelines for PubMed, WikiText and BabyLM corpora feeding GNN models, implemented CNN prototypes from faculty ideas, and ran controlled, checkpointed experiments with my advisor. Final project: a pre-registered study of whether sentence structure helps a frozen hallucination detector.',
+        zh: '为 PubMed、WikiText 和 BabyLM 语料搭建 PyTorch NLP 预处理管线，供 GNN 模型使用；把导师的研究想法实现为 CNN 原型；与导师一起做带 checkpoint 和统一日志的对照实验。收尾项目：一项预注册研究，检验句法结构能否帮助一个冻结的幻觉检测模型。',
       },
     },
   },
@@ -286,8 +302,8 @@ export const experiences = [
     date: { en: 'Jul 2024 – Aug 2025', zh: '2024 年 7 月 – 2025 年 8 月' },
     location: 'Remote',
     summary: {
-      en: 'Supported live online classes of 150+ students with real-time Q&A, led 5–6 breakout groups through lab work, and reviewed code toward independent debugging.',
-      zh: '在 150+ 人的线上课中实时解答学生问题，实验环节平均带 5–6 个小组完成练习，并通过代码审查引导学生独立排查问题。',
+      en: 'Technical Interview Prep (Python data structures and algorithms): supported live online classes of 150+ students, led 5–6 breakout groups of 4–5 students each week through live problem-solving and debugging, and gave targeted hints after reading each student’s code.',
+      zh: '技术面试准备课（Python 数据结构与算法）：在 150+ 人的线上课中实时答疑，每周带 5–6 个小组（每组 4–5 人）现场解题与调试，先读懂学生代码再给出针对性提示。',
     },
     highlights: ['150+ students', 'Led 5–6 breakout groups', 'Nominated “Best Tech Fellow”'],
   },
@@ -297,10 +313,10 @@ export const experiences = [
     date: { en: 'Jan 2024 – Sep 2026', zh: '2024 年 1 月 – 2026 年 9 月' },
     location: { en: 'Boston, MA', zh: '波士顿，MA' },
     summary: {
-      en: 'Worked with the advisor on research direction and experiment design; owned literature review, data analysis and preprocessing, and reusable Python experiment pipelines. Final project: a pre-registered study of whether sentence structure helps a frozen hallucination detector.',
-      zh: '与导师共同探讨研究方向与实验设计，负责文献调研、研究数据的分析与预处理，以及可复用的 Python 实验管线。收尾项目：一项预注册研究，检验句法结构能否帮助一个冻结的幻觉检测模型。',
+      en: 'Built PyTorch NLP preprocessing pipelines for PubMed, WikiText and BabyLM corpora feeding GNN models, implemented CNN prototypes, and ran controlled experiments with checkpointing and standardized logging. Final project: a pre-registered study of whether sentence structure helps a frozen hallucination detector.',
+      zh: '为 PubMed、WikiText 和 BabyLM 语料搭建 PyTorch NLP 预处理管线供 GNN 模型使用，实现 CNN 原型，并做带 checkpoint 与统一日志的对照实验。收尾项目：一项预注册研究，检验句法结构能否帮助一个冻结的幻觉检测模型。',
     },
-    highlights: ['Pre-registered experiments', 'Hallucination detection', 'Experiment pipelines'],
+    highlights: ['NLP data preprocessing', 'GNN / CNN prototypes', 'Pre-registered experiments'],
   },
   // {
   //   company: 'HackUMass',
@@ -319,7 +335,7 @@ export const education = [
   {
     school: { en: 'University of Massachusetts Amherst', zh: '麻省大学阿默斯特分校' },
     degree: { en: 'MS, Computer Science', zh: '计算机科学硕士' },
-    date: { en: '2025 — 2026', zh: '2025 年 — 2026 年' },
+    date: { en: '2025 — May 2026', zh: '2025 年 — 2026 年 5 月' },
   },
   {
     school: { en: 'University of Massachusetts Boston', zh: '麻省大学波士顿分校' },
@@ -330,9 +346,19 @@ export const education = [
 
 export const projects = [
   {
+    title: 'NPC Dialogue Data Pipeline',
+    cat: 'ML',
+    tech: ['Python', 'Ray', 'MinHash', 'fastText', 'SGLang'],
+    desc: {
+      en: 'In progress: a parallel Ray pipeline that cleans large Chinese dialogue datasets for NPC fine-tuning with heuristic filters, MinHash near-dedup, benchmark decontamination, a fastText out-of-character filter and SGLang rewriting into persona-consistent data.',
+      zh: '进行中：基于 Ray 的并行管线，清洗大规模中文对话数据用于 NPC 微调，包括启发式过滤、MinHash 近重复去重、评测集去污染、fastText 出戏过滤，以及用 SGLang 改写为符合人设的数据。',
+    },
+    year: 2026,
+  },
+  {
     title: 'AI Character Dialogue Data',
     cat: 'ML',
-    tech: ['vLLM', 'Ray Data', 'Llama 3.1', 'Qwen3', 'Python'],
+    tech: ['vLLM', 'Ray Data', 'Llama 3.1', 'Qwen2.5 LoRA', 'Python'],
     desc: {
       en: 'Fifty original characters with their own voices, limits and refusals; 11,959 AI-written conversations generated on one GPU; a small model trained nine times on unfiltered, AI-graded and human-mixed data, then tested on unseen characters. Planned in advance: filtering made no measurable difference, and 340 hand-graded replies showed the AI grader was too strict to trust.',
       zh: '50 个原创角色，各有说话方式、边界和拒绝规则；在一张 GPU 上生成 11,959 段对话；用未筛选、AI 评分器筛选、掺入真人对话三种数据把一个小模型训练了 9 次，再在没见过的角色上测试。实验方案事先定好：筛选没有带来可测出的差别，340 条人工评分显示评分器过严、不可靠。',
@@ -353,10 +379,10 @@ export const projects = [
   {
     title: 'Patient Education System',
     cat: 'ML',
-    tech: ['Python', 'OpenAI API', 'MedGemma', 'LLM Judges'],
+    tech: ['Python', 'OpenAI Batch API', 'LLM-as-a-Judge', 'VLMs'],
     desc: {
-      en: 'Built and evaluated a dual-agent patient-education workflow for radiology use cases, with unified LM-judge analysis across multiple model outputs.',
-      zh: '围绕放射影像患者教育场景构建并评测双 Agent workflow，使用统一 LM-judge 流程比较多种模型输出。',
+      en: 'Three-stage LLM-as-a-Judge evaluation pipeline (data audit, input extraction, resumable OpenAI Batch API runs with token and cost tracking) scoring 13 vision-language models from the InternVL3.5, MedGemma, Qwen3-VL and GPT-5 families. Findings of EACL 2027.',
+      zh: '三阶段 LLM-as-a-Judge 评测管线（数据审计、输入抽取、可续跑的 OpenAI Batch API 调用及 token 与成本统计），评测 InternVL3.5、MedGemma、Qwen3-VL 与 GPT-5 系列共 13 个视觉语言模型。EACL 2027 Findings。',
     },
     link: 'https://arxiv.org/abs/2604.14656',
     featured: true,
@@ -365,10 +391,10 @@ export const projects = [
   {
     title: 'Block by Block',
     cat: 'Web',
-    tech: ['FastAPI', 'PostgreSQL', 'Python', 'REST APIs'],
+    tech: ['Python', 'FastAPI', 'Pydantic', 'PostgreSQL'],
     desc: {
-      en: 'Owned the server-side API layer for a Minecraft plugin tool, modelling player runtime state into responses and queries the frontend and analytics could consume directly.',
-      zh: '负责 Minecraft 插件工具的服务端 API 层，把玩家运行时状态整理成前端与分析流程可直接消费的接口结构与查询方式。',
+      en: 'Graduate team project: the FastAPI backend of a Minecraft server-analytics tool, with REST endpoints over PostgreSQL and Pydantic request and response models aligned with the database schema.',
+      zh: '研究生团队项目：Minecraft 服务器数据分析工具的 FastAPI 后端，基于 PostgreSQL 的 REST 接口，用 Pydantic 定义与数据库结构一致的请求和响应模型。',
     },
     link: 'https://tlarkusdmdikg68r.usttp.larksuite.com/file/F5uubQTJGoyxmbxrEGXuwoyttNg?from=from_copylink',
     year: 2025,
@@ -407,6 +433,16 @@ export const projects = [
     link: 'https://devpost.com/software/ree-see-it',
     featured: true,
     year: 2023,
+  },
+  {
+    title: 'PureScan',
+    cat: 'Swift',
+    tech: ['Swift', 'SwiftUI', 'VisionKit', 'Vision', 'PDFKit'],
+    desc: {
+      en: 'On-device scan-to-PDF iOS app: VisionKit multi-page capture, Core Image enhancement, PDFKit preview and export, and Vision document-edge detection overlaid on an aspect-fit SwiftUI canvas.',
+      zh: '纯本地扫描转 PDF 的 iOS 应用：VisionKit 多页拍摄、Core Image 图像增强、PDFKit 预览与导出，并把 Vision 检测到的文档边缘叠加到等比缩放的 SwiftUI 画布上。',
+    },
+    year: 2025,
   },
   {
     title: 'BookEZ',
@@ -510,9 +546,10 @@ export const projects = [
 ]
 
 export const skills = {
-  languages: ['Python', 'Swift', 'JavaScript', 'TypeScript', 'SQL', 'Java', 'C'],
-  frameworks: ['PyTorch', 'FastAPI', 'Node.js', 'Express', 'React', 'SwiftUI', 'UIKit'],
-  tools: ['OpenAI API', 'Docker', 'PostgreSQL', 'Git', 'VLMs', 'GNN', 'Xcode'],
+  languages: ['Python', 'SQL', 'Swift', 'Java', 'C', 'JavaScript', 'TypeScript'],
+  aiml: ['PyTorch', 'SGLang', 'Ray', 'LoRA', 'fastText', 'OpenAI Batch API', 'LLM-as-a-Judge', 'Data Preprocessing'],
+  frameworks: ['FastAPI', 'Pydantic', 'PostgreSQL', 'REST APIs', 'SwiftUI', 'React'],
+  tools: ['Docker', 'Git', 'Linux'],
 }
 
 export const links = {
