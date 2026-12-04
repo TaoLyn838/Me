@@ -7,6 +7,7 @@ export function SiteHeader({ page }) {
   const c = site[lang]
   const items = [
     { id: 'home', label: c.nav.home },
+    { id: 'about', label: c.nav.about },
     { id: 'swe', label: c.nav.swe },
     { id: 'ai-ml', label: c.nav.aiml },
   ]

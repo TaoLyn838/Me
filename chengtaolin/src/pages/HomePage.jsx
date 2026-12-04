@@ -33,16 +33,6 @@ export function HomePage() {
             <Rich parts={parts} />
           </p>
         ))}
-        {c.home.sections.map((section) => (
-          <section key={section.heading} className="bio-section">
-            <h2 className="eyebrow">{section.heading}</h2>
-            {section.paragraphs.map((parts, i) => (
-              <p key={i}>
-                <Rich parts={parts} />
-              </p>
-            ))}
-          </section>
-        ))}
       </article>
     </main>
   )

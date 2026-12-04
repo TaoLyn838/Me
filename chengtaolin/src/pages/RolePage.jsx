@@ -1,5 +1,5 @@
 import { useLang } from '../hooks/useLang'
-import { links, projects, rolePages, site, t } from '../data/content'
+import { projects, rolePages, site, t } from '../data/content'
 
 // Lark brief links were switched off on 2026-09-28; don't surface them here.
 function projectHref(project) {
@@ -33,16 +33,7 @@ export function RolePage({ page }) {
   return (
     <main className="role-main">
       <h1 className="page-title">{t(data.title, lang)}</h1>
-      <p className="page-intro">
-        {t(data.intro, lang)}{' '}
-        <a className="text-link" href={links.resume[lang]} target="_blank" rel="noopener noreferrer">
-          {c.resumePdf}
-        </a>
-        {' · '}
-        <a className="text-link" href={`mailto:${links.email}`}>
-          {c.emailMe}
-        </a>
-      </p>
+      <p className="page-intro">{t(data.intro, lang)}</p>
 
       <dl className="stack-grid">
         {data.stack.map((group) => (

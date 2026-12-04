@@ -171,13 +171,10 @@ p {
 .home-bio > p + p {
   margin-top: 20px;
 }
-.bio-section {
-  margin-top: 40px;
-  padding-top: 32px;
-  border-top: 1px solid var(--rule);
-}
-.bio-section p + p {
-  margin-top: 16px;
+.home-bio strong,
+.about-main strong {
+  font-weight: 600;
+  color: var(--ink-strong);
 }
 
 /* ---- Role pages (/swe, /ai-ml): centered 740px column ---- */
@@ -270,6 +267,17 @@ p {
 }
 .entry-date {
   color: var(--muted);
+}
+
+/* ---- About: sections separated by a single .rule ---- */
+.about-main .page-title + .about-section {
+  margin-top: 40px;
+}
+.about-section p + p {
+  margin-top: 16px;
+}
+.about-section.compact p + p {
+  margin-top: 4px;
 }
 
 /* ---- Footer ---- */
