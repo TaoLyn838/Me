@@ -33,9 +33,7 @@ export const site = {
           { text: 'Findings of EACL 2027', strong: true },
           '. Previously, I was a Research Fellow at the UMass Boston AI Lab and a ',
           { text: 'CodePath Tech Fellow', strong: true },
-          ' (nominated ',
-          { text: 'Best Tech Fellow', em: true },
-          ').',
+          '.',
         ],
         [
           'I’m currently looking for full-time ',
@@ -139,9 +137,7 @@ export const site = {
           { text: 'EACL 2027 Findings', strong: true },
           ' 接收的论文。此前，我在 UMass Boston 人工智能实验室担任研究员，也是 ',
           { text: 'CodePath 技术助教', strong: true },
-          '（曾获',
-          { text: '「最佳技术助教」', em: true },
-          '提名）。',
+          '。',
         ],
         [
           '我正在寻找',
