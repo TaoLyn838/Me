@@ -3,7 +3,7 @@ import { links, site } from '../data/content'
 import { pageHref } from '../lib/pages'
 
 export function SiteHeader({ page }) {
-  const { lang } = useLang()
+  const { lang, setLang } = useLang()
   const c = site[lang]
   const items = [
     { id: 'home', label: c.nav.home },
@@ -33,6 +33,17 @@ export function SiteHeader({ page }) {
         <a className="nav-link" href={links.resume[lang]} target="_blank" rel="noopener noreferrer">
           {c.nav.resume}
         </a>
+        <span className="nav-lang">
+          <span className="nav-divider" aria-hidden="true">|</span>
+          <button
+            type="button"
+            className="lang-toggle"
+            aria-label={c.langToggleLabel}
+            onClick={() => setLang(lang === 'en' ? 'zh' : 'en')}
+          >
+            {c.langToggle}
+          </button>
+        </span>
       </nav>
     </header>
   )

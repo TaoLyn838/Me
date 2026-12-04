@@ -109,6 +109,15 @@ p {
   color: var(--ink-strong);
   font-weight: 700;
 }
+/* Language switch: last item of the nav, after a faint divider. */
+.nav-lang {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.nav-divider {
+  color: #ccc;
+}
 
 /* ---- Shared text pieces ---- */
 .eyebrow {
@@ -267,13 +276,10 @@ p {
 .site-footer {
   max-width: 1144px;
   margin: 0 auto;
-  padding: 24px 32px 40px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 24px;
-  font-size: 14px;
-  color: var(--muted);
+  padding: 64px 32px 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #999;
 }
 .lang-toggle {
   font: inherit;
@@ -281,7 +287,6 @@ p {
   background: none;
   border: 0;
   padding: 0;
-  min-height: 44px;
   cursor: pointer;
 }
 .lang-toggle:hover {
@@ -310,6 +315,9 @@ p {
     font-size: 30px;
   }
   .site-footer {
-    padding: 16px 20px 32px;
+    padding: 64px 20px 32px;
+  }
+  .nav-divider {
+    display: none; /* the toggle may wrap to its own line on phones */
   }
 }
