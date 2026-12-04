@@ -109,6 +109,15 @@ p {
   color: var(--ink-strong);
   font-weight: 700;
 }
+/* Language switch: last item of the nav, after a faint divider. */
+.nav-lang {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 12px;
+}
+.nav-divider {
+  color: #ccc;
+}
 
 /* ---- Shared text pieces ---- */
 .eyebrow {
@@ -162,13 +171,10 @@ p {
 .home-bio > p + p {
   margin-top: 20px;
 }
-.bio-section {
-  margin-top: 40px;
-  padding-top: 32px;
-  border-top: 1px solid var(--rule);
-}
-.bio-section p + p {
-  margin-top: 16px;
+.home-bio strong,
+.about-main strong {
+  font-weight: 600;
+  color: var(--ink-strong);
 }
 
 /* ---- Role pages (/swe, /ai-ml): centered 740px column ---- */
@@ -263,17 +269,22 @@ p {
   color: var(--muted);
 }
 
+/* ---- About: sections separated by a single .rule ---- */
+.about-main .page-title + .about-section {
+  margin-top: 40px;
+}
+.about-section p + p {
+  margin-top: 16px;
+}
+
 /* ---- Footer ---- */
 .site-footer {
   max-width: 1144px;
   margin: 0 auto;
-  padding: 24px 32px 40px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 8px 24px;
-  font-size: 14px;
-  color: var(--muted);
+  padding: 64px 32px 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #999;
 }
 .lang-toggle {
   font: inherit;
@@ -281,7 +292,6 @@ p {
   background: none;
   border: 0;
   padding: 0;
-  min-height: 44px;
   cursor: pointer;
 }
 .lang-toggle:hover {
@@ -310,6 +320,9 @@ p {
     font-size: 30px;
   }
   .site-footer {
-    padding: 16px 20px 32px;
+    padding: 64px 20px 32px;
+  }
+  .nav-divider {
+    display: none; /* the toggle may wrap to its own line on phones */
   }
 }
